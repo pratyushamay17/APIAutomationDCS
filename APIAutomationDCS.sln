@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIAutomationDCS", "APIAutomationDCS.csproj", "{132222D4-C665-4E31-8E43-2E1657CE8765}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{132222D4-C665-4E31-8E43-2E1657CE8765}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{132222D4-C665-4E31-8E43-2E1657CE8765}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{132222D4-C665-4E31-8E43-2E1657CE8765}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{132222D4-C665-4E31-8E43-2E1657CE8765}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {896A0D1F-427E-4B1F-8C6F-F15DC1C6F20F}
+	EndGlobalSection
+EndGlobal
