@@ -18,3 +18,4 @@ Add visualStudio Extension called Reqnroll which is community support continuati
 Run tests:
 1. Open Test → Windows → Test Explorer
 2. Click Run All Tests
+<img width="1477" height="1004" alt="image" src="https://github.com/user-attachments/assets/d0ded690-33d9-4daa-ac93-e8493d32a048" />
